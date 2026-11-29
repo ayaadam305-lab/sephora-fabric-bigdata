@@ -114,7 +114,6 @@ The top drivers are the Makeup category, the online-only flag (which lowers the 
 README.md
 01–06_*.ipynb   Fabric notebooks, in run order
 dashboard.png, pipeline_run.png   screenshots
-Sephora_Fabric_Walkthrough.pptx   3-slide walkthrough
 ```
 
 ## Credits and AI use
